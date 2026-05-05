@@ -1,0 +1,10 @@
+===== File Compression Report =====
+Original File: input.txt
+Compressed File: compressed2.cmp
+Original Size: 604 bytes
+Compressed Size: 452 bytes
+Reduction: 25.1656%
+Algorithm Used: Huffman Coding
+Compression Status: Efficient Compression
+Compression Time: 0.03733 seconds
+Status: Compression process completed
